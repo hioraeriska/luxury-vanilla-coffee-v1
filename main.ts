@@ -1,3 +1,4 @@
+// Velvet Hour: staged vanilla-first simmer, coffee added late at lower heat.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
